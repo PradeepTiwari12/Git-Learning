@@ -10,6 +10,11 @@ console.log(footer)
 =======
 const payment="Integrated the payment gateway"
 console.log(payment)
+<<<<<<< HEAD
 // const upi="Integrated the UPI";
 // console.log(upi)
 >>>>>>> 298c257 (payment  added)
+=======
+const upi="Integrated the UPI";
+console.log(upi)
+>>>>>>> 40e5fdc (upi  added)
